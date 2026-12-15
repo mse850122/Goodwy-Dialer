@@ -2,7 +2,7 @@
 
 <img src="app/src/main/res/drawable/ic_launcher.png" width="120" alt="App icon"/>
 
-# Right Dialer
+# Goodwy Dialer
 <a href='https://play.google.com/store/apps/details?id=com.goodwy.dialer'><img alt='Get it on Google Play' src='https://play.google.com/intl/en_us/badges/static/images/badges/en_badge_web_generic.png' height=80/></a>
 </div>
 
@@ -21,3 +21,11 @@ buying me a coffee! Your support helps me maintain and improve this project.
 
 
 *Based on [Simple Dialer](https://github.com/SimpleMobileTools/Simple-Dialer), [Fossify Phone](https://github.com/FossifyOrg/Phone).*
+
+
+## Custom build
+
+- Release version: `1.1.1`
+- Base source: Goodwy Dialer `8.3.0`
+- Package ID: `com.goodwy.dialer`
+- Persian language and coffee/cream launcher customization are maintained on the `release/1.1.1-coffee-fa` branch.
