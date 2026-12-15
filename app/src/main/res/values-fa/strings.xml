@@ -63,10 +63,19 @@
     <string name="import_call_history">وارد کردن تاریخچهٔ تماس</string>
     <string name="faq_1_title">من صدای تماس ورودی را می‌شنوم اما نمایشگر روشن نمی‌شود. باید چه کاری انجام دهم؟</string>
     <string name="faq_1_text">این مشکل ممکن است بسته به دلایل مشکلات مختلفی در دستگاه و سامانه رخ دهد، بنابراین جواب کلی برای آن سخت است. باید تنظیمات دستگاهتان را بررسی کنید و مطمئن شوید که برنامه اجازه دارد در پس‌زمینه اجرا شود و روی برنامه‌های دیگر نمایش داده شود.</string>
-    <string name="app_launcher_name">تلفن</string>
+    <string name="app_launcher_name">Goodwy Dialer</string>
     <string name="call_merge">یکی کردن تماس ها</string>
     <string name="call_split">جدا کردن تماس ها</string>
     <string name="conference_manage">مدیریت تماس های رایزنی</string>
     <string name="call_swap">رفتن به تماس دیگر</string>
     <string name="conference">رایزنی</string>
+
+    <string name="call_is_being_connected">تماس شما در حال برقراری است…</string>
+    <string name="call_notification_channel">وضعیت تماس</string>
+    <string name="call_notification_channel_high_priority">وضعیت تماس (اولویت بالا)</string>
+    <string name="calling_accounts">حساب‌های تماس</string>
+    <string name="faq_2_title">چرا تماس‌های اضطراری به‌درستی برقرار نمی‌شوند؟</string>
+    <string name="faq_2_text">به دلیل محدودیت‌های سیستم‌عامل، تماس اضطراری فقط از طریق برنامه تلفن پیش‌فرض دستگاه برقرار می‌شود. برای اطمینان از عملکرد درست تماس‌های اضطراری، برنامه تلفن سیستمی را نصب و فعال نگه دارید.</string>
+    <string name="faq_3_title">چرا بعضی از مخاطبینم در برنامه نمایش داده نمی‌شوند؟</string>
+    <string name="faq_3_text">این برنامه فقط مخاطبینی را نمایش می‌دهد که شماره تلفن داشته باشند. مخاطبین بدون شماره تلفن در برنامه نشان داده نمی‌شوند.</string>
 </resources>
