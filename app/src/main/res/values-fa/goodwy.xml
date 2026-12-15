@@ -7,7 +7,7 @@
     <string name="missed_calls_g">تماس های بی پاسخ</string>
     <string name="missed_call_notifications_g">اعلان‌های تماس بی‌پاسخ</string>
     <string name="dialpad_preferences">تنظیمات صفحه شماره گیری</string>
-    <string name="call_start_end_vibration">لرزش زمانی که تماس شما شروع و پایان است</string>
+    
 
     <string name="show_contact_thumbnails_g">نمایش تصاویر کوچک مخاطب</string>
     <string name="hide_dialpad_letters_g">پنهان کردن حروف صفحه شماره گیری</string>
@@ -58,15 +58,15 @@
 
     <string name="show_recent_calls">نمایش و جستجوی تماس‌های اخیر</string>
     <string name="search_contacts_in_dialpad">جستجوی مخاطبین هنگام شماره گیری</string>
-    <string name="open_dialpad_when_call_from_another_app">هنگام تلاش برای برقراری تماس از یک برنامه دیگر، صفحه شماره گیری را باز کنید</string>
-    <string name="open_dialpad_when_call_from_another_app_summary">این می تواند از شما در برابر بدافزارهایی که بدون اطلاع شما تماس برقرار می کنند محافظت کند.</string>
-    <string name="number_of_recent_calls_displays">نمایش تعداد تماس های اخیر</string>
-    <string name="number_of_recent_calls_displays_summary">به دلیل گروه‌بندی، تعداد ردیف‌های نمایش داده شده ممکن است کمتر باشد.</string>
-    <string name="group_calls">گروه بندی تماس ها</string>
+    
+    
+    
+    
+    
     <string name="group_all_calls">همه تماس ها را گروه بندی کنید، فقط آخرین تماس نشان داده می شود</string>
-    <string name="call_button_style">سبک دکمه زنگ</string>
+    
     <string name="call_notes">یادداشت های تماس</string>
-    <string name="back_pressed_end_call">اقدام برگشت تماس را به پایان می رساند</string>
+    
     <string name="keep_calls_in_popup_summary">بعد از اینکه به یک تماس پاسخ می‌دهید، آن تماس در اعلان‌های شما باقی می‌ماند و به صورت تمام صفحه نمایش داده نمی‌شود. این کار برای جلوگیری از ایجاد اختلال در برنامه‌های دیگر، مانند هنگام بازی، انجام می‌شود.</string>
     <string name="turn_on_speaker_in_popup">روشن کردن خودکار بلندگو</string>
     <string name="turn_on_speaker_in_popup_summary">اگر هدستی وصل نباشد، بلندگو روشن خواهد شد.</string>
@@ -74,13 +74,13 @@
     <string name="block_calls">مسدود کردن تماس ها</string>
     <string name="edit_number_before_call">ویرایش شماره قبل از تماس</string>
     <string name="on_favorite_click">وقتی روی مورد علاقه کلیک می کنید</string>
-    <string name="call_using_same_sim">از همان سیم کارتی استفاده کنید که تماس قبلی (آخر) با آن برقرار شده است</string>
+    
     <string name="answer_end_other_call">پاسخ دادن و پایان دادن به تماس فعلی</string>
     <string name="quick_answers">پاسخ های سریع</string>
     <string name="voicemail">صوتی</string>
     <string name="show_voicemail_icon">نمایش نماد صوتی</string>
     <string name="secondary_dialpad_language">زبان شماره گیری ثانویه</string>
-    <string name="sim_card_selection_dialog_style">سیم کارت انتخاب سبک محاوره ای</string>
+    
     <string name="clear_dialpad_when_start_call">هنگام شروع تماس شماره گیری شده را پاک کنید</string>
 
     <!-- Notifications -->
@@ -89,7 +89,7 @@
         <item quantity="other">تماس از دست رفته %d</item>
     </plurals>
     <string name="missed_call_from">Missed call from %s</string>
-    <string name="keep_calls_in_popup">تماس ها را در اعلان ها بگذارید</string>
+    
     <string name="on_contact_click">وقتی روی یک مخاطب کلیک می‌کنید</string>
     <string name="on_recent_click">وقتی روی تماس اخیر کلیک می‌کنید</string>
     <string name="add_pause">اضافه کردن مکث ۲ ثانیه‌ای (،)</string>
@@ -116,6 +116,61 @@
     <string name="start_name_with_surname">نمایش نام خانوادگی پیش از نام</string>
     <string name="typeface_normal">معمولی</string>
     <string name="vibrate_on_button_press">لرزش هنگام لمس دکمه</string>
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
     <string name="back_pressed_end_call">با فشردن دکمه بازگشت، تماس پایان یابد</string>
     <string name="call_button_style">ظاهر دکمه تماس</string>
     <string name="call_start_end_vibration">لرزش هنگام شروع و پایان تماس</string>
