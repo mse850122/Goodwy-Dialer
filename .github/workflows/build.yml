@@ -9,6 +9,10 @@ on:
 permissions:
   contents: read
 
+concurrency:
+  group: goodwy-dialer-1-1-1
+  cancel-in-progress: true
+
 jobs:
   build:
     runs-on: ubuntu-latest
