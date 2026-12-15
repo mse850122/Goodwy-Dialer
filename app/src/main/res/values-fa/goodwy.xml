@@ -96,4 +96,24 @@
     <string name="missed">از دست رفته</string>
     <string name="incoming">ورودی</string>
     <string name="outgoing">خروجی</string>
+
+    <string name="backups">نسخه‌های پشتیبان</string>
+    <string name="block_hidden_calls">مسدود کردن تماس از شماره‌های مخفی</string>
+    <string name="block_unknown_calls">مسدود کردن تماس از شماره‌های ناشناس</string>
+    <string name="change_date_and_time_format">تغییر قالب تاریخ و زمان</string>
+    <string name="feature_locked">قفل‌شده</string>
+    <string name="format_phone_numbers">قالب‌بندی شماره‌های تلفن</string>
+    <string name="ios_g">سبک iOS</string>
+    <string name="last_used_tab">آخرین زبانه استفاده‌شده</string>
+    <string name="list_view">نمای فهرستی</string>
+    <string name="manage_shown_tabs">مدیریت زبانه‌های نمایش‌داده‌شده</string>
+    <string name="no_entries_for_exporting">موردی برای خروجی گرفتن پیدا نشد</string>
+    <string name="no_entries_for_importing">موردی برای وارد کردن پیدا نشد</string>
+    <string name="notifications">اعلان‌ها</string>
+    <string name="security">امنیت</string>
+    <string name="show_call_confirmation_dialog">نمایش تأییدیه پیش از برقراری تماس</string>
+    <string name="skip_delete_confirmation">حذف بدون نمایش پیام تأیید</string>
+    <string name="start_name_with_surname">نمایش نام خانوادگی پیش از نام</string>
+    <string name="typeface_normal">معمولی</string>
+    <string name="vibrate_on_button_press">لرزش هنگام لمس دکمه</string>
 </resources>
