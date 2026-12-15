@@ -132,7 +132,7 @@ android {
         )
     }
 
-    namespace = project.property("APP_ID").toString()
+    namespace = "com.goodwy.dialer"
 
     lint {
         checkReleaseBuilds = false
