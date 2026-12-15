@@ -41,7 +41,7 @@ jobs:
           EOF
 
       - name: Build FOSS debug APK
-        run: ./gradlew --no-daemon assembleFossDebug
+        run: bash gradlew --no-daemon assembleFossDebug
 
       - name: Build FOSS release APK
         run: ./gradlew --no-daemon assembleFossRelease
