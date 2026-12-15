@@ -24,6 +24,8 @@ jobs:
 
       - name: Set up Gradle
         uses: gradle/actions/setup-gradle@v4
+        with:
+          gradle-version: '9.3.1'
 
       - name: Prepare local build properties
         run: |
@@ -41,7 +43,7 @@ jobs:
           EOF
 
       - name: Build FOSS debug APK
-        run: bash gradlew --no-daemon assembleFossDebug
+        run: gradle --no-daemon assembleFossDebug
 
       - name: Build FOSS release APK
         run: ./gradlew --no-daemon assembleFossRelease
