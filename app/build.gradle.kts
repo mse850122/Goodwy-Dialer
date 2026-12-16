@@ -123,7 +123,7 @@ android {
 
     androidResources {
         @Suppress("UnstableApiUsage")
-        generateLocaleConfig = true
+        generateLocaleConfig = false
     }
 
     tasks.withType<KotlinCompile> {
